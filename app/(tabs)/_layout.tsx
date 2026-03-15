@@ -1,6 +1,14 @@
 import { Tabs } from 'expo-router';
-import { StyleSheet } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 import { Colors } from '../../constants/theme';
+
+function TabIcon({ emoji, color }: { emoji: string; color: string }) {
+  return (
+    <Text style={{ fontSize: 20, opacity: color === Colors.tabBarActive ? 1 : 0.5 }}>
+      {emoji}
+    </Text>
+  );
+}
 
 export default function TabsLayout() {
   return (
@@ -44,11 +52,6 @@ export default function TabsLayout() {
   );
 }
 
-// Simple emoji icon since we don't have custom icon assets yet
-function TabIcon({ emoji, color }: { emoji: string; color: string }) {
-  const { Text } = require('react-native');
-  return <Text style={{ fontSize: 20, opacity: color === Colors.tabBarActive ? 1 : 0.5 }}>{emoji}</Text>;
-}
 
 const styles = StyleSheet.create({
   tabBar: {

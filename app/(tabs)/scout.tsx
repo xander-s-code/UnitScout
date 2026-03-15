@@ -9,7 +9,8 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import MapView, { Marker, PROVIDER_DEFAULT, type MapPressEvent } from 'react-native-maps';
+import MapView, { Marker, PROVIDER_DEFAULT } from 'react-native-maps';
+import type { MapPressEvent } from 'react-native-maps';
 import { HabitatScoreCard } from '../../components/scout/HabitatScoreCard';
 import { SpeciesScoreRow } from '../../components/scout/SpeciesScoreRow';
 import { SPECIES_CONFIGS } from '../../constants/species';
