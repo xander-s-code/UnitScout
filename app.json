@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "UnitScout",
+    "slug": "unit-scout",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "unitscout",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1A08"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.unitscout.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "UnitScout uses your location to analyze terrain and habitat quality for hunting areas."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0D1A08"
+      },
+      "package": "com.unitscout.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "UnitScout uses your location to analyze terrain and habitat quality for hunting areas."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
